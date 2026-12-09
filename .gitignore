@@ -1,0 +1,28 @@
+# --- Secretos y entorno ---
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Base de datos (Fase 4) ---
+*.db
+*.db-wal
+*.db-shm
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
